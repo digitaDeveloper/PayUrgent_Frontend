@@ -1,0 +1,81 @@
+
+
+.recharge__paymentbox {
+  
+  border-radius: 16px !important;
+  -moz-border-radius: 16px;
+  -webkit-border-radius: 16px;
+  -webkit-box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  padding: 20px 40px 40px 40px;
+}
+
+
+.all_heads h2::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 40px;
+    height: 3px;
+    background-color: #726ab0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+
+.opBox{
+    background: #fff;
+    box-shadow: 0 0 10px #bfbfbf;
+   
+    border-radius: 15px
+}
+
+.opBox::-webkit-scrollbar {
+  width: 0.4rem;
+  display: none;
+}
+
+@media(max-width: 575px) {
+    .recharge__paymentbox {
+        padding:20px 15px
+    }
+}
+
+
+.opContainer{
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 13px #ddd;
+    width: fit-content;
+    padding: 2px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+
+
+.ant-table {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .ant-table-thead > tr > th {
+    background-color: #f0f0f0;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .ant-table-tbody > tr > td {
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .ant-tag {
+    background-color: #e6fffb;
+    color: #52c41a;
+    border: none;
+  }
+  

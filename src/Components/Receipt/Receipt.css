@@ -1,0 +1,145 @@
+/* Receipt.css */
+.overlay-receipt {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.receipt-popup {
+    background: white;
+    animation: fadeIn 0.4s ease-in-out;
+    width: 400px;
+    max-height: 600px;
+    background-color: #ffffff;
+    color: #000;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.receipt-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.checkmark-icon {
+    font-size: 30px;
+    color: #2ecc71;
+    background: #ffffff; /* Background color of the checkmark icon */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    line-height: 50px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin: 10px 0 5px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+
+}
+
+p {
+    margin: 0;
+    font-size: 14px;
+    color: #000;
+}
+
+.receipt-details {
+    font-size: 14px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.bold-text {
+    font-weight: bold;
+    color: #000; /* Use a darker text color for emphasis */
+}
+
+hr {
+    border: 1px solid #e0e0e0; /* Lighter color for the horizontal line */
+    margin: 20px 0;
+}
+
+.receipt-footer {
+    text-align: center;
+}
+
+.pdf-button, .close-button {
+    background-color: #1f1f1f; /* Dark color for buttons */
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.pdf-button:hover, .close-button:hover {
+    background-color: #444; /* Slightly lighter hover effect */
+}
+
+.close-button {
+    margin-left: 10px;
+}
+
+.receipt-ministatement {
+    margin: 20px 0;
+    text-align: left;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  
+  .receipt-ministatement h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .ministatement-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .ministatement-table th,
+  .ministatement-table td {
+    border: 1px solid #ddd;
+    padding: 4px;
+    text-align: center;
+    font-size: 12px;
+  }
+  
+  .ministatement-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    font-size: 12px;
+  }
+  
+  .ministatement-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .ministatement-table tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .receipt-footer {
+    margin-top: 20px;
+  }

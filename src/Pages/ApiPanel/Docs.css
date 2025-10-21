@@ -1,0 +1,87 @@
+.mainDoc {
+  padding: 10px;
+  background-color: #fff;
+  width: calc(100% - 470px);
+}
+
+.apiHeader {
+  padding-bottom: 20px;
+}
+
+.apiEndpoint {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+.codeSnippet{
+  width: max-content;
+}
+.method {
+  background-color: #2d72d9;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.url {
+  font-size: 18px;
+  color: #333;
+  word-wrap: break-word;
+  width: 85%;
+}
+
+.reqparams {
+  margin-bottom: 30px;
+}
+
+.paramsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.paramsTable th, .paramsTable td {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  text-align: left;
+}
+
+.paramsTable th {
+  background-color: #f1f1f1;
+  font-weight: 600;
+}
+
+
+
+pre {
+  background-color: #f7f8fa;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: 'Source Code Pro', monospace;
+}
+
+.playground {
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  height: 600px;
+
+}
+
+.playground h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.playground pre {
+  background-color: #272c34;
+  color: #ffffff;
+}

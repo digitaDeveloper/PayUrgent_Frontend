@@ -1,0 +1,10 @@
+.ant-tabs-tab-active {
+    font-weight: bold;
+    color: #40a9ff;
+    background-color: #fff ! important;
+
+  }
+  .ant-tabs-tab {
+    font-size: 0.9rem ! important;
+    color: #1890ff;
+  }

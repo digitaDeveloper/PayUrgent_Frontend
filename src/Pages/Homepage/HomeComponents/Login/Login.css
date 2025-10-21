@@ -1,0 +1,241 @@
+.login > div {
+    box-shadow: 0 0 20px 5px #999999b0;
+    display: flex;
+  }
+  
+  .login > div > div {
+    width: 50%;
+  }
+  
+  .login > div > .agent-login {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .login > div > .agent-login > .top {
+    text-align: center;
+  }
+  
+  .login > div > .agent-login > .top > h1 {
+    color: var(--main-dark-color);
+  }
+  
+  .login > div > .agent-login > .top > p {
+    font-weight: 500;
+  }
+  
+  .login > div > .agent-login > .top > p > span {
+    color: var(--main-dark-color);
+    cursor: pointer;
+  }
+  
+  .login > div > .agent-login > .top > p > span:hover {
+    color: var(--main-light-color);
+  }
+  
+  .login > div > .agent-login > .inp-div {
+    padding: 30px 0;
+  }
+  
+  .login > div > .agent-login > .inp-div > div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  
+  .login > div > .agent-login > .inp-div input {
+    width: 100%;
+    padding: 10px 50px;
+    outline: none;
+    border: 1.5px solid var(--text-color);
+  }
+  
+  .login > div > .agent-login > .inp-div input:focus {
+    box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .login > div > .agent-login > .inp-div > div > i {
+    position: absolute;
+    padding: 2px 10px 2px 15px;
+    border-right: 1px solid var(--text-color);
+    color: var(--text-color);
+  }
+  
+  .login > div > .agent-login > .inp-div > .pass-inp {
+    margin: 25px 0 23px 0;
+  }
+  
+  .login > div > .agent-login > .inp-div > p {
+    font-weight: 600;
+    color: var(--main-dark-color);
+    cursor: pointer;
+  }
+  
+  .login > div > .agent-login > .inp-div > p:hover {
+    color: var(--main-light-color);
+  }
+  
+  .login > div > .agent-login > .inp-div > button {
+    width: 100%;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+    margin-top: 20px;
+  }
+  
+  .login > div > .agent-login > .inp-div > button:hover {
+    background: var(--main-dark-color);
+  }
+  
+  .login > div > .agent-login > .social-link > .top-text {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login > div > .agent-login > .social-link > .top-text::before {
+    content: "";
+    width: 100%;
+    height: 1.2px;
+    background: #b3b3b3;
+    position: absolute;
+  }
+  
+  .login > div > .agent-login > .social-link > .top-text > p {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-color);
+    padding: 0 10px;
+    background: #fff;
+    z-index: 9;
+  }
+  
+  .login > div > .agent-login > .social-link > .link {
+    font-size: 1.7rem;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px 0;
+  }
+  
+  .login > div > .agent-login > .social-link > .link > a {
+    height: 40px;
+    width: 40px;
+    margin: 0 10px ;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+  }
+  .login > div > .agent-login > .social-link > .link > a:hover{
+    background:#f8f8f8;
+  }
+  .login > div > .help {
+    background: var(--main-dark-color);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 25px;
+  }
+  
+  .login > div > .help > h1 {
+    font-size: 3.2rem;
+    text-align: center;
+  }
+  
+  .login > div > .help > p {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  
+  .login > div > .help > .phone-num {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    margin: 20px 0 45px 0;
+  }
+  
+  .login > div > .help > .phone-num > .phone-icon {
+    background: #fff;
+    color: var(--main-dark-color);
+    padding: 10px;
+    border-radius: 50%;
+    border: none;
+    margin-right: 15px;
+  }
+  
+  .login > div > .help > .help-img {
+    width: 45%;
+  }
+  
+  .login > div > .help > .help-img > img {
+    height: 100%;
+    width: 100%;
+  }
+  
+  @media screen and (max-width:900px) {
+    .login > div{
+      flex-direction: column;
+    }
+    .login > div > div{
+      width: 100%;
+    }
+  }
+  @media screen and (max-width:400px) {
+    .login > div > .agent-login > .social-link > .link{
+      justify-content: space-between;
+    }
+    .login > div > .agent-login > .social-link > .link > a{
+      margin: 0;
+    }
+    .login > div > .agent-login > .inp-div input{
+      padding-right: 10px;
+    }
+  }
+
+  .help-section {
+    width: 50%;
+    background-color: #333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+  }
+  
+  .help-title {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .help-text {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .contact-info {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .contact-icon {
+    background-color: white;
+    color: #333;
+    padding: 8px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .help-image {
+    width: 50%;
+  }
+  

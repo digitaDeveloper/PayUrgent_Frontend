@@ -1,0 +1,9 @@
+//export const apiUrl = "https://api.digitalindiapay.net";
+//export const apiUrl = "http://localhost:3002";
+// export const apiUrl = "https://api.loginpay.co.in";
+// export const apiUrl = "https://api.dhankolipe.in";
+// export const appName = "DHANKOLI RECHARGE";
+export const apiUrl = "https://api.payurgent.in/"
+export const appName = "PAY URGENT";
+//export const appName = "Digital India Pay";
+// export const appName = "Login Pay";

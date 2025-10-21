@@ -1,0 +1,55 @@
+.product-top{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.machines > div{
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+    border-bottom: 1px solid #cccaca ;
+}
+.machines > div > .img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.machines > div > .text{
+    width: 66%;
+    padding: 0 0 0 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.machines > div > .text > h1{
+    color: var(--main-dark-color);
+}
+.machines > div > .text > h1 >span{
+    color: var(--text-color);
+}
+
+.machines > div > .text > div{
+    margin: 20px 0;
+}
+.machines > div > .text > div > p:first-child{
+    margin-bottom: 15px;
+}
+.last-product{
+    border: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+@media screen and (max-width:1000px) {
+    .machines > div{
+        flex-direction: column;
+    }
+    .machines > div > .text{
+        width: 100%;
+        padding: 15px 0 0 0 ;
+        align-items: center;
+        text-align: center;
+    }
+}

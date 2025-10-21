@@ -1,0 +1,301 @@
+/* about start  */
+.about {
+    display: flex;
+}
+
+.about .content {
+    width: 58.33333333%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+
+.about .content .para {
+    font-size: 1.4rem;
+}
+
+.about .content .para p {
+    margin: 20px 0;
+}
+
+.about .img {
+    width: 41.66666667%;
+    padding-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about .img img {
+    max-width: 100%;
+}
+
+@media screen and (max-width:1150px) {
+    .content-heading {
+        font-size: 3.4rem;
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .content-heading {
+        font-size: 3.4rem;
+        text-align: center;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about .content,
+    .about .img {
+        width: 100%;
+    }
+
+    .about .content {
+        text-align: center;
+    }
+
+    .about .content .content-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+
+/* about end  */
+
+
+/* our vission start */
+.vision .vision-head {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vision .content {
+    display: flex;
+    padding: 30px 0;
+}
+
+.vision .content .img {
+    display: flex;
+    width: 41.66666667%;
+    align-items: center;
+
+}
+
+.vision .content .img img {
+    width: 100%;
+    height: fit-content;
+    padding-right: 20px;
+
+}
+
+.vision .content .box-parents {
+    display: flex;
+    flex-direction: column;
+    width: 58.33333333%;
+    padding-left: 20px;
+}
+
+.vision .content .box-parents .box {
+    background: #ffffff;
+    margin: 15px 0;
+    display: flex;
+    max-width: 620px;
+    box-shadow: 0 0 20px 10px #bbbb;
+
+}
+
+.vision .content .box-parents .box .box-img img {
+    max-height: 100%;
+    height: 100%;
+}
+
+.vision .content .box-parents .box .box-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 15px;
+
+}
+
+.vision .content .box-parents .box .box-text h1 {
+    font-size: 2.7rem;
+    color: var(--main-dark-color);
+}
+
+.vision .content .box-parents .box .box-text h1 span {
+    color: var(--main-color);
+}
+
+.vision .content .box-parents .box .box-text p {
+    font-size: 1.7rem;
+}
+
+@media screen and (max-width:1000px) {
+    .vision .content {
+        flex-direction: column;
+    }
+
+    .vision .content .img {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        padding: 10px 0 30px 0;
+    }
+
+    .vision .content .img img {
+        max-width: 550px;
+    }
+
+    .vision .content .box-parents {
+        width: 100%;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .vision .content .box-parents .box {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .vision .content .box-parents .box {
+        flex-direction: column;
+        padding: 15px 0;
+        overflow: hidden;
+    }
+
+    .vision .content .box-parents .box .box-img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .vision .content .box-parents .box .box-text {
+        text-align: center;
+        padding: 15px 10px;
+    }
+}
+
+/* our vission end */
+
+
+/* score card start */
+.score-bg {
+    background: #f6f7f8;
+}
+
+.score .score-head {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.score .main-content {
+    display: flex;
+    padding: 25px 0;
+}
+
+.score .main-content .img {
+    width: 50%;
+    padding: 0 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.score .main-content .img img {
+    width: 100%;
+}
+
+.score .main-content .score-box {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.score .main-content .score-box .box-container {
+    width: 95%;
+}
+
+.score .main-content .score-box .box-container .box-line {
+    min-height: 180px;
+    display: flex;
+}
+
+.score .main-content .score-box .box-container .box-line .box {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid #c9c9c9;
+    border-right: 1px solid #c9c9c9;
+    background-image: url(https://ezeepay.app/images_2022/os_bx_shadow.png);
+    background-position: bottom right;
+    background-repeat: no-repeat;
+    padding: 0 10px;
+}
+
+.score .main-content .score-box .box-container .box-line .box h1 {
+    font-size: 3.5rem;
+}
+
+.score .main-content .score-box .box-container .box-line .box h1 span {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.score .main-content .score-box .box-container .box-line .box p {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+@media screen and (max-width:1000px) {
+    .score .main-content {
+        flex-direction: column;
+    }
+
+    .score .main-content .img {
+        width: 100%;
+    }
+
+    .score .main-content .img img {
+        max-width: 550px;
+    }
+
+    .score .main-content .score-box {
+        width: 100%;
+        padding: 30px 0;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .score .main-content .score-box .box-container .box-line {
+        flex-direction: column;
+        height: 400px;
+    }
+
+    .score .main-content .score-box .box-container .box-line .box {
+        width: 100%;
+        height: 50%;
+    }
+}
+
+/* score card end */

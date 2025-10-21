@@ -1,0 +1,140 @@
+div input.mobile-inp[type="number"]::-webkit-inner-spin-button,
+div input.mobile-inp[type="number"]::-webkit-outer-spin-button,
+div input.mobile-inp[type="number"]::-webkit-input-placeholder {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+.contact {
+  flex-direction: column;
+}
+.contact .contact-head{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 0 0 30px 0;
+}
+.contact > .form {
+  background: var(--main-dark-color);
+  padding: 40px;
+}
+.contact > .form > form input {
+  outline: none;
+  border: 0;
+  padding: 10px;
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.contact > .form > form input {
+  color: var(--main-dark-color);
+  width: -webkit-fill-available;
+}
+.contact > .form > form div:nth-child(1) input {
+  max-width: calc(50% - 10px);
+}
+
+.contact > .form > form > .radio-inp input {
+  width: auto;
+}
+
+.contact > .form > form > .radio-inp {
+  display: flex;
+}
+.contact > .form > form > .radio-inp div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px 0 0;
+  color: #fff;
+}
+.contact > .form > form > .radio-inp div input {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+}
+.contact > .form > form > .radio-inp div input:checked {
+  background-color: red;
+  border-color: red;
+}
+.contact > .form > form > .radio-inp label {
+  font-size: 1.6rem;
+  margin: 0 0px 0 10px;
+}
+
+.form-btn input {
+  width: 100px !important;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.form-btn input:hover {
+  box-shadow: 0px 0px 6px 2px #ffffff66;
+}
+
+@media screen and (max-width: 800px) {
+  .contact > .form > form > .radio-inp {
+    flex-direction: column;
+  }
+  .contact > .form > form > .radio-inp div {
+    justify-content: flex-start;
+  }
+  .contact > .form {
+    padding: 40px 20px;
+  }
+}
+
+.contact .getintouch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  row-gap: 40px;
+  padding: 50px 0;
+}
+.contact .getintouch > div {
+  width: calc(50% - 15px);
+  padding: 30px;
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 0 20px 5px #d4d3d3;
+}
+.contact .getintouch div .head,
+.contact .getintouch div .getintouch-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.contact .getintouch div .getintouch-text{
+  margin-top: 5px;
+}
+.contact .getintouch div .head img {
+  height: 50px;
+  margin-bottom: 10px;
+}
+.contact .getintouch div .head h1 {
+  font-size: 2rem;
+}
+.contact .getintouch div .getintouch-text ul li {
+  font-size: 1.4rem;
+}
+.contact .getintouch div .getintouch-text ul li span {
+  font-weight: 600;
+}
+
+.contact .getintouch div .getintouch-text a {
+  font-size: 1.5rem;
+}
+
+
+@media screen and (max-width:800px) {
+  .contact .getintouch > div{
+    width: 100%;
+  }
+}

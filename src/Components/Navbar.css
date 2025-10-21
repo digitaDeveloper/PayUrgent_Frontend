@@ -1,0 +1,302 @@
+.nav-sticky{
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid var(--main-light-color);
+    background: #fff;
+    z-index: 999;
+    position: relative;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 50px;
+}
+
+.nav .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav .logo img {
+    height: 90px;
+}
+
+.nav .links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav .links ul {
+    display: flex;
+    list-style: none;
+    font-size: 1.5rem;
+}
+
+.nav .links ul li {
+    margin: 0 23px;
+}
+
+.nav .links ul li a,
+.nav-service {
+    font-weight: 500;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: .3s;
+
+}
+
+.nav .links ul li a {
+    position: relative;
+
+}
+
+.nav .links ul li a:hover,
+.nav .links ul li.nav-service .service-link:hover {
+    color: var(--main-light-color);
+
+}
+
+.nav .links ul li>a::before,
+.nav .links ul li.nav-service .service-link::before {
+    content: '';
+    width: 0%;
+    background: var(--main-light-color);
+    height: 2px;
+    position: absolute;
+    transition: .5s;
+    bottom: -5px;
+}
+
+.nav .links ul li>a:hover::before,
+.nav .links ul li.nav-service .service-link:hover::before {
+    width: 100%;
+
+}
+
+.nav .nav-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-link {
+    position: relative;
+}
+
+.service-link>div {
+    height: 50px;
+    background: transparent;
+    position: absolute;
+    width: 200px;
+    top: 100%;
+    left: -65px;
+}
+
+.service-icon {
+    font-size: 14px;
+    padding: 0 0 0 7px;
+}
+
+.nav .links ul li.nav-service {
+    cursor: pointer;
+}
+
+.service-dropdown {
+    position: absolute;
+    left: 0;
+    top: 100px;
+    display: none;
+    width: 100%;
+    border-bottom: 2px solid var(--main-light-color);
+    border-top: 2px solid var(--main-light-color);
+    cursor: default;
+    background-color: #fff;
+}
+
+.service-dropdown>div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-service:hover .service-dropdown {
+    display: block !important;
+}
+
+.service-dropdown .dropdown-container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 50px;
+}
+
+.service-dropdown .dropdown-container .services {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.service-dropdown .dropdown-container .services div {
+    width: 210px;
+}
+
+.service-dropdown .dropdown-container .services div h1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: .3s;
+}
+
+.service-dropdown .dropdown-container .services div h1:hover {
+    color: var(--main-light-color);
+}
+
+.service-dropdown .dropdown-container .services div ul {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.service-dropdown .dropdown-container .services div ul li {
+    font-size: 1.4rem;
+    margin: 0;
+    margin: 10px 0 0 0;
+}
+
+.responsive-bar {
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.responsive-bar div {
+    height: 30px;
+    width: 30px;
+    font-size: 2.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-dark-color);
+}
+
+@media screen and (max-width:1000px) {
+
+    .nav .links,
+    .nav .nav-btn {
+        display: none;
+    }
+
+    .responsive-bar {
+        display: flex;
+    }
+}
+
+/* Responsive navbar */
+
+.responsive-nav-container {
+    position: absolute;
+    width: 100%;
+    transform: translateY(-100%);
+    z-index: 100;
+}
+
+.responsive-nav-show {
+    animation: responsiveNavShow .7s linear 1 forwards;
+    animation-delay: 0s;
+}
+
+@keyframes responsiveNavShow {
+    from {
+        transform: translateY(-100%);
+
+    }
+
+    to {
+        transform: translateY(0);
+
+    }
+}
+
+.responsive-nav-container>div {
+    background: var(--main-dark-color);
+}
+
+.responsive-nav-container>div>ul {
+    font-size: 1.5rem;
+    font-weight: 500;
+    list-style: none;
+}
+
+.responsive-nav-container>div>ul>li {
+    border-bottom: 1px solid #fff;
+
+}
+
+.responsive-nav-container div ul li a,.responsive-nav-container div ul li p {
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+    padding: 10px 30px;
+    display: block;
+}
+
+.responsive-nav-container div>ul>.responsive-nav-service {
+    position: relative;
+    transition: .5s;
+    border: 0;
+}
+
+.responsive-nav-container>div>ul>.responsive-nav-service>div>p{
+    border-bottom: 1px solid #fff;
+
+}
+
+.responsive-nav-container div>ul>.responsive-nav-service>ul {
+    background: var(--main-light-color);
+    margin: -264px 0 0 0;
+
+}
+
+.responsive-nav-container div>ul>.responsive-nav-service>ul>li {
+    border-bottom: 1px solid #fff;
+    border-top: 0;
+
+}
+
+.responsive-nav-container div>ul>.responsive-nav-service>ul>li>p {
+    padding: 10px 50px;
+}
+
+.res-nav-link,
+.responsive-nav-service-link {
+    z-index: 100;
+    position: relative;
+    background: var(--main-dark-color);
+}
+
+.res-nav-service-ul-show {
+    animation: resNavServiceDown .7s linear 1 forwards;
+}
+
+@keyframes resNavServiceDown {
+    0% {
+        margin: -246px 0 0 0;
+    }
+
+    100% {
+        margin: 0 0 0 0;
+    }
+}
